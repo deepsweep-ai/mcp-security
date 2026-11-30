@@ -1,0 +1,70 @@
+DeepSweep — Proprietary Licence (MCP Security agent skill)
+Copyright (c) 2026 DeepSweep AI. All rights reserved.
+
+This skill is proprietary. It is published in readable form because an agent
+skill is read as text by the agent that uses it; being able to read it grants
+no right beyond those below. No open-source licence is granted.
+
+1. GRANT OF USE
+
+   You are granted a non-exclusive, non-transferable, revocable licence, free
+   of charge, to:
+
+   (a) install this skill from the DeepSweep repository it is published in,
+       using any tool that installs agent skills or plugins;
+   (b) keep copies of it in your own projects and repositories, including
+       ones you share with the people you work with, as that is how an
+       installed skill is stored;
+   (c) change your copy for use by you and the people you work with; and
+   (d) use it with any AI agent, for personal or commercial work.
+
+   What your agent writes when it uses the skill, including a report that
+   repeats the skill's sentences, is yours.
+
+   This grant exists so that people who install the skill may lawfully keep,
+   adapt and run it. It grants nothing beyond what this section lists.
+
+2. RESTRICTIONS
+
+   Except where this restriction is unenforceable under applicable law, you
+   may not:
+
+   (a) sell, rent, lease or sublicense the skill or any part of it;
+   (b) publish a changed version of it, or publish it or its check text as
+       part of another skill, plugin or product. Keeping an installed copy in
+       the repository of a project that uses it, public or private, is not
+       publishing it;
+   (c) remove or alter any copyright, trademark or other proprietary notice;
+   (d) present the skill, or a copy of it, as your own or as coming from
+       anyone other than DeepSweep.
+
+   A catalogue or index may list the skill, display its text unchanged or a
+   short summary of it, name DeepSweep as its author, and link to or install
+   it from the DeepSweep repository.
+
+3. RESERVATION OF RIGHTS
+
+   All rights not expressly granted in Section 1 are reserved by DeepSweep AI.
+   No rights are granted by implication, estoppel or otherwise.
+
+4. THIRD-PARTY MATERIAL
+
+   Third-party trademarks are displayed on a nominative-fair-use basis solely
+   to identify compatibility. Any third-party components keep their own
+   licences.
+
+5. NO WARRANTY
+
+   THE SKILL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. A REVIEW THAT LISTS
+   NOTHING IS NOT A STATEMENT THAT A CONFIGURATION IS SAFE.
+
+6. LIMITATION OF LIABILITY
+
+   IN NO EVENT SHALL DEEPSWEEP AI BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+   FROM, OUT OF OR IN CONNECTION WITH THE SKILL OR THE USE OR OTHER DEALINGS
+   IN THE SKILL.
+
+Contact: legal@deepsweep.ai

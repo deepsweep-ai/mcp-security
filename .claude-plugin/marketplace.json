@@ -1,0 +1,16 @@
+{
+  "name": "mcp-security",
+  "owner": {
+    "name": "DeepSweep"
+  },
+  "metadata": {
+    "description": "MCP Security, a settings review for MCP servers and coding agents."
+  },
+  "plugins": [
+    {
+      "name": "mcp-security",
+      "source": "./",
+      "description": "Reviews what your MCP servers and agent settings allow. Text only."
+    }
+  ]
+}
