@@ -89,7 +89,7 @@ Applies when a server entry has `"trust": true`.
 
 ### 6. Credential written in plain text (High)
 
-Read every string value in every listed file, not only its servers. Make two passes.
+Check every string value in the files already open for the other checks, not only their servers. This check opens no other file. Make two passes.
 
 **Pass 1, the whole file.** Top-level fields, fields inside `projects` entries, lists, server entries: everything. A value counts wherever it sits when it is one of these:
 
@@ -161,7 +161,7 @@ Files: `.claude/settings.json`, `.claude/settings.local.json`, `~/.claude/settin
 `permissions.allow` holds `Bash`, `Bash(*)`, `Bash(:*)` or another rule that matches every command.
 
 - Sentence: `Claude Code may run any shell command without asking you (allow rule <rule>).`
-- Change: `Allow only the commands you need, such as Bash(npm run test:*).` If the person asks you to make the edit, the edit is to move the rule from `allow` to `ask`.
+- Change: `Allow only the commands you need, such as Bash(npm run test:*).`
 - Claude Code checks `deny` and `ask` before `allow`. If the same file also denies or asks for every shell command, report nothing. If another Claude Code settings file does, report the item as Medium and say: `Not in effect here: a deny or ask rule in <that file> covers every command.`
 
 ### 9. A sensitive command allowed (High)

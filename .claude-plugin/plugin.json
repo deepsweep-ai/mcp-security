@@ -1,7 +1,7 @@
 {
   "name": "mcp-security",
   "displayName": "MCP Security",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Review what your MCP servers and agent settings allow: servers not pinned to a version, credentials in plain text, remote servers with no sign-in, and agents set to act without asking. Text only; reads files and changes nothing unless you say yes.",
   "author": {
     "name": "DeepSweep",

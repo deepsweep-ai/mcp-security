@@ -2,7 +2,7 @@
 
 Ask your coding agent what your MCP servers and agent settings allow, and get back the lines worth changing.
 
-MCP Security is an agent skill. It gives your agent a fixed checklist for the settings files that Claude Code, Cursor, Codex, VS Code, Windsurf, Antigravity, Trae, Gemini CLI and Claude Desktop already use. Your agent reads those files, lists each line worth a second look with the file and line number, and says what to change. It changes nothing unless you say yes, and it is told to leave credentials for you to move.
+MCP Security is an agent skill. It gives your agent a fixed checklist for the settings files that Claude Code, Cursor, Codex, VS Code, Windsurf, Antigravity, Trae, Gemini CLI and Claude Desktop already use. Your agent reads those files, lists each line worth a second look with the file and line number, and says what to change. It changes no file: you make the changes. Before it opens settings files in your home folder, which is where most API keys are written, it asks you.
 
 It is text only. It installs no program, starts no server and has no account.
 
@@ -80,7 +80,7 @@ A file that exists and cannot be read is listed as not read. It is not counted a
 
 The skill itself sends nothing anywhere. It has no code and makes no network requests.
 
-Your agent reads the settings files to review them, so their contents go to your agent's model provider, as with anything else your agent reads. If one of those files holds a live credential, that credential is part of what the agent reads. If you would rather no settings file leave your machine, use one of the editor extensions below, which read the files locally.
+Your agent reads the settings files to review them, so their contents go to your agent's model provider, as with anything else your agent reads. It asks before opening the ones in your home folder, and reviews only your project's files if you say no. If one of those files holds a live credential, that credential is part of what the agent reads. If you would rather no settings file leave your machine, use one of the editor extensions below, which read the files locally.
 
 The skill does not measure you. The skills CLI does its own counting: when you install a public skill with `npx skills add`, the CLI reports the skill's name and your agent's name to skills.sh. Set `DISABLE_TELEMETRY=1` to switch that off.
 
