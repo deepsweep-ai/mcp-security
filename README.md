@@ -2,7 +2,7 @@
 
 Ask your coding agent what your MCP servers and agent settings allow, and get back the lines worth changing.
 
-MCP Security is an agent skill. It gives your agent a fixed checklist for the settings files that Claude Code, Cursor, Codex, VS Code, Windsurf, Antigravity, Trae, Gemini CLI and Claude Desktop already use. Your agent reads those files, lists each line worth a second look with the file and line number, and says what to change. It changes no file: you make the changes. Before it opens settings files in your home folder, which is where most API keys are written, it asks you.
+MCP Security is an agent skill. It gives your agent a fixed checklist for the settings files that Claude Code, Cursor, Codex, VS Code, GitHub Copilot CLI, Windsurf, Antigravity, Trae, Gemini CLI and Claude Desktop already use. Your agent reads those files, lists each line worth a second look with the file and line number, and says what to change. It changes no file: you make the changes. Before it opens settings files in your home folder, which is where most API keys are written, it asks you.
 
 It is text only. It installs no program, starts no server and has no account.
 
@@ -66,7 +66,7 @@ Ask in your own words:
 
 ## Where it looks
 
-In the open project and in your home folder: `.mcp.json`, `.vscode/mcp.json`, `.cursor/mcp.json`, `.claude/settings.json`, `~/.claude.json`, `~/.codex/config.toml`, and the MCP settings files of Claude Desktop, VS Code, Windsurf, Antigravity, Trae and Gemini CLI. The full list is in [skills/mcp-security/references/files.md](skills/mcp-security/references/files.md).
+In the open project and in your home folder: `.mcp.json`, `.vscode/mcp.json`, `.cursor/mcp.json`, `.github/mcp.json`, `.claude/settings.json`, `~/.claude.json`, `~/.codex/config.toml`, `~/.copilot/mcp-config.json`, and the MCP settings files of Claude Desktop, VS Code, Windsurf, Antigravity, Trae and Gemini CLI. The full list is in [skills/mcp-security/references/files.md](skills/mcp-security/references/files.md).
 
 A file that exists and cannot be read is listed as not read. It is not counted as clear.
 

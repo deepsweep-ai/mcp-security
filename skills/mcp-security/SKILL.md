@@ -1,10 +1,10 @@
 ---
 name: mcp-security
-description: Reviews MCP server and AI coding agent settings for risky access. Lists servers that are not pinned to a version, credentials written in plain text, remote servers with no sign-in, folders shared too widely, and agents set to act without asking. Use when asked whether an MCP setup or agent configuration is safe, before or after adding an MCP server, or when working with .mcp.json, .cursor/mcp.json, .vscode/mcp.json, .claude/settings.json, ~/.claude.json, ~/.codex/config.toml or a similar settings file.
+description: Reviews MCP server and AI coding agent settings for risky access. Lists servers that are not pinned to a version, credentials written in plain text, remote servers with no sign-in, folders shared too widely, and agents set to act without asking. Use when asked whether an MCP setup or agent configuration is safe, before or after adding an MCP server, or when working with .mcp.json, .cursor/mcp.json, .vscode/mcp.json, .github/mcp.json, .claude/settings.json, ~/.claude.json, ~/.codex/config.toml, ~/.copilot/mcp-config.json or a similar settings file.
 license: Proprietary. LICENSE.txt has complete terms
 metadata:
   author: DeepSweep
-  version: "1.0.1"
+  version: "1.1.0"
   homepage: https://deepsweep.ai
 ---
 

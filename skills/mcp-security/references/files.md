@@ -10,6 +10,7 @@ Home paths are written with `~`. Use the real home folder to open them and `~` t
 | --- | --- |
 | `.mcp.json`, `mcp.json` | MCP servers (shared format) |
 | `.vscode/mcp.json` | MCP servers, VS Code |
+| `.github/mcp.json` | MCP servers, GitHub Copilot CLI |
 | `.cursor/mcp.json` | MCP servers, Cursor |
 | `.claude/mcp.json` | MCP servers, Claude Code |
 | `.windsurf/mcp_config.json` | MCP servers, Windsurf |
@@ -29,6 +30,7 @@ Home paths are written with `~`. Use the real home folder to open them and `~` t
 | `~/.claude/mcp.json` | MCP servers, Claude Code |
 | `~/.claude/settings.json` | Claude Code permissions, hooks and `env` |
 | `~/.cursor/mcp.json` | MCP servers, Cursor |
+| `~/.copilot/mcp-config.json` | MCP servers, GitHub Copilot CLI |
 | `~/.codeium/windsurf/mcp_config.json` | MCP servers, Windsurf |
 | `~/.gemini/config/mcp_config.json`, `~/.gemini/antigravity/mcp_config.json` | MCP servers, Antigravity |
 | `~/.gemini/settings.json` | MCP servers and trust, Gemini CLI |
@@ -45,6 +47,7 @@ Home paths are written with `~`. Use the real home folder to open them and `~` t
 ## Where servers are listed inside a file
 
 - JSON files list servers under `mcpServers`, `servers` or `mcp_servers`. Read all three if present.
+- `.mcp.json` and `.github/mcp.json` may instead list servers at the top level, with no `mcpServers` around them. There, each top-level key whose value holds `command`, `url` or `type` is a server.
 - `~/.claude.json` also holds `projects`, with one entry per project path, each with its own `mcpServers`. Check every entry. When an item comes from one of them, say `~/.claude.json (a project entry)` and do not print the project's path.
 - Codex lists servers as `[mcp_servers.<name>]` tables in `config.toml`.
 
