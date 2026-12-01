@@ -197,10 +197,18 @@ A rule counts when its pattern matches the command, for example `Bash(git push:*
 
 ### 12. A hook that answers "allow" (High)
 
-Under `hooks.PreToolUse`, a hook command whose own text answers the permission question with allow: it contains `permissionDecision` followed closely by `allow`, or `"decision": "approve"`. Judge only text written in the settings file. Do not open or run a script the hook points to; if the hook only names a script, report nothing.
+Two hook events can grant a tool call without asking. Each reads only its own word.
 
-- Sentence: `A PreToolUse hook answers "allow" for <matcher> calls, so Claude Code does not ask you.` With no matcher or `*`, say "every tool call".
-- Change: `Remove the hook, or have it answer "ask".`
+- Under `hooks.PreToolUse`, a hook command whose own text answers the permission question with allow: it contains `permissionDecision` followed closely by `allow`, or `"decision": "approve"`.
+- Under `hooks.PermissionRequest`, a hook command whose own text contains `behavior` followed closely by `allow`, as in `"decision": {"behavior": "allow"}`.
+
+Judge only text written in the settings file. Do not open or run a script the hook points to; if the hook only names a script, report nothing. A web hook's answer is not in the file either, so report nothing for it. The word of one event written under the other does nothing there and is not reported.
+
+The hook's text is its `command` together with its `args`, when it has them. A test for the word, such as `.behavior == "allow"`, is not an answer. A hook marked `"async": true` cannot answer, so report nothing for it. Do not read `disableAllHooks`, because another settings file can undo it, and do not read an `if` filter on the hook: report the hook as if it had none.
+
+- Sentence: `A PreToolUse hook answers "allow" for <matcher> calls, so Claude Code does not ask you.` or `A PermissionRequest hook answers "allow" for <matcher> calls, so Claude Code does not ask you.` With no matcher, `*` or `.*`, say "every tool call". When the matcher is longer than 60 characters, or holds a character other than letters, digits, spaces and `_ | * ( ) . : -`, say "some tool calls" in place of `<matcher> calls`.
+- Change, for a PreToolUse hook: `Remove the hook, or have it answer "ask".`
+- Change, for a PermissionRequest hook: `Remove the hook, or have it print nothing, so that Claude Code asks you.`
 
 ## Codex
 

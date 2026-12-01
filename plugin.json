@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "mcp-security",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Review what your MCP servers and agent settings allow: servers not pinned to a version, credentials in plain text, remote servers with no sign-in, and agents set to act without asking. Text only; reads settings files, asks before your home folder, and changes no file.",
   "author": {
     "name": "DeepSweep",
