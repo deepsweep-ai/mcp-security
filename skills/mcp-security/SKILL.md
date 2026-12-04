@@ -4,7 +4,7 @@ description: Reviews MCP server and AI coding agent settings for risky access. L
 license: Proprietary. LICENSE.txt has complete terms
 metadata:
   author: DeepSweep
-  version: "1.2.0"
+  version: "1.3.0"
   homepage: https://deepsweep.ai
 ---
 

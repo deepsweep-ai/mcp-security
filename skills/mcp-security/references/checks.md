@@ -97,7 +97,7 @@ Check every string value in the files already open for the other checks, not onl
 - a private key block (`-----BEGIN ... PRIVATE KEY-----`) anywhere inside the value, spaces and line breaks included;
 - a URL that holds a password (`scheme://user:<password>@host`), or a token in one of the table's formats as its user name, a query value or a path segment, or a query parameter that names a key or token and holds a literal value of 8 or more characters, such as `?api_key=<value>`.
 
-In a server entry's other fields, the ones that are not `env`, headers, the URL or `args`, a URL counts only for a password to another machine or a token in one of the table's formats. A schema example, an analytics address with its public key, or an address on this machine there is the tool's own.
+In a server entry's other fields, the ones that are not `env`, headers, the URL or `args`, a URL counts only for a password to another machine or a token in one of the table's formats. A schema example, an analytics address with its public key, or an address on this machine there is the tool's own. The same holds everywhere in a VS Code `settings.json` outside its terminal environment (below): the other keys are extensions' own, such as a database connection to `localhost` or a notebook server's `?token=`.
 
 Example: `"primaryApiKey": "sk-ant-..."` at the top level of `~/.claude.json` is not in any server. It is reported as `Anthropic API key written in plain text (setting primaryApiKey)`.
 
@@ -118,7 +118,7 @@ Example: `"primaryApiKey": "sk-ant-..."` at the top level of `~/.claude.json` is
 
 A short or worded value such as `sk-no-key-required` is not a token. Neither is a value that contains `example`, `placeholder` or `redacted`, or one character eight times in a row.
 
-**Pass 2, names.** Only inside a server's `env`, `headers`, `http_headers`, `bearer_token` and `args`, and inside a settings `env` block. Other fields in these files, such as an agent's own account and cache entries in `~/.claude.json`, are not judged by their names.
+**Pass 2, names.** Only inside a server's `env`, `headers`, `http_headers`, `bearer_token` and `args`, inside a settings `env` block, and inside VS Code's terminal environment in a VS Code `settings.json`: `terminal.integrated.env.osx`, `.linux` and `.windows`, the `env` of each profile under `terminal.integrated.profiles.<platform>`, and the `env` of `terminal.integrated.automationProfile.<platform>`. VS Code passes these to the terminals it opens, including the one an agent's commands run in. When a key is written twice in one file, read the last one, as VS Code does. Other fields in these files, such as an agent's own account and cache entries in `~/.claude.json`, are not judged by their names.
 
 - a value of 8 or more characters with no spaces, held under a name that says it is a credential (`TOKEN`, `SECRET`, `PASSWORD`, `API_KEY`, `ACCESS_KEY`, `CLIENT_SECRET`, `AUTHORIZATION`, `PAT`, `COOKIE`, any other name ending in `KEY`, and the like, including a name written as one word such as `PGPASSWORD` or `AUTHTOKEN`)
 - a header such as `Authorization: Bearer <value>`
@@ -140,8 +140,9 @@ A query parameter named `code`, `sig` or `signature` is a sign-in for check 3 an
 - `true`, `false`, a number, a file path, or a plain URL with no user name, password or key in it
 - lower-case words joined by `-`, `_` or `.`, such as `authorization_code`, unless the name says password: a password may be plain words. Only joined words are excused: one unbroken word of 8 or more characters under a credential name counts, however ordinary it looks, unless it is one of the placeholders above
 
-- Sentence: `<Kind> written in plain text (server "<name>", <env | header | argument | field> <key>).` Outside any server: `(setting <key>)`, or `(env <key>)` for a settings `env` block.
+- Sentence: `<Kind> written in plain text (server "<name>", <env | header | argument | field> <key>).` Outside any server: `(setting <key>)`, or `(env <key>)` for a settings `env` block or VS Code's terminal environment.
 - Change: `Any agent or extension that can read the file can read it. Move it to an environment variable or your editor's secret prompt, then rotate it.`
+- Change, for VS Code's terminal environment, which already is one: `Any agent or extension that can read the file can read it, and VS Code passes it to the terminals it opens. Set it in the environment VS Code starts with, for example from your shell profile or a secret manager, refer to it here as ${env:NAME}, then rotate it.`
 - Never print the value, any part of it, its length, or its first or last characters.
 
 ## Claude Code

@@ -20,7 +20,7 @@ Home paths are written with `~`. Use the real home folder to open them and `~` t
 | `.gemini/settings.json` | MCP servers and trust, Gemini CLI |
 | `.codex/config.toml` | Codex settings and MCP servers |
 | `.claude/settings.json`, `.claude/settings.local.json` | Claude Code permissions, hooks and `env` |
-| `.vscode/settings.json` | VS Code agent mode approvals |
+| `.vscode/settings.json` | VS Code agent mode approvals, and the terminal environment |
 
 ## In the home folder
 
@@ -40,9 +40,9 @@ Home paths are written with `~`. Use the real home folder to open them and `~` t
 | `~/Library/Application Support/Code/User/mcp.json` | MCP servers, VS Code on macOS |
 | `~/.config/Code/User/mcp.json` | MCP servers, VS Code on Linux |
 | `~/AppData/Roaming/Code/User/mcp.json` | MCP servers, VS Code on Windows |
-| `~/Library/Application Support/Code/User/settings.json` | VS Code agent mode approvals, macOS |
-| `~/.config/Code/User/settings.json` | VS Code agent mode approvals, Linux |
-| `~/AppData/Roaming/Code/User/settings.json` | VS Code agent mode approvals, Windows |
+| `~/Library/Application Support/Code/User/settings.json` | VS Code agent mode approvals and terminal environment, macOS |
+| `~/.config/Code/User/settings.json` | VS Code agent mode approvals and terminal environment, Linux |
+| `~/AppData/Roaming/Code/User/settings.json` | VS Code agent mode approvals and terminal environment, Windows |
 
 ## Where servers are listed inside a file
 
